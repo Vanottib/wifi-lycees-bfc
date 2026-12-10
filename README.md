@@ -85,6 +85,21 @@ L'icône et les informations du `.exe` sont dans `rsrc_windows_amd64.syso`. Pour
 
 Chaque Release publiée sur GitHub fabrique automatiquement les 3 programmes (voir `.github/workflows/release.yml`).
 
+## Politique de signature du code (Code signing policy)
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+- **Auteur et approbateur des versions :** [Vanottib](https://github.com/Vanottib). Chaque version publiée est approuvée manuellement.
+- **Fabrication :** les programmes sont compilés uniquement par GitHub Actions, à partir du code public de ce dépôt.
+
+### Vie privée (Privacy policy)
+
+Ce programme n'envoie aucune information à d'autres systèmes en réseau, sauf ce qui est nécessaire à son fonctionnement :
+- ton identifiant et ton mot de passe sont envoyés **uniquement** au portail WiFi du lycée (`controller.access.network`), pour te connecter ;
+- il vérifie si Internet fonctionne grâce aux adresses de test publiques de Google, Microsoft et Apple, sans y envoyer aucune donnée personnelle.
+
+Aucune statistique, aucune télémétrie, aucune donnée n'est collectée par l'auteur.
+
 ## Licence
 
 MIT : voir [LICENSE](LICENSE).
