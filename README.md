@@ -85,12 +85,10 @@ L'icône et les informations du `.exe` sont dans `rsrc_windows_amd64.syso`. Pour
 
 Chaque Release publiée sur GitHub fabrique automatiquement les 3 programmes (voir `.github/workflows/release.yml`).
 
-## Politique de signature du code (Code signing policy)
+## Signature du code
 
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
-
-- **Auteur et approbateur des versions :** [Vanottib](https://github.com/Vanottib). Chaque version publiée est approuvée manuellement.
-- **Fabrication :** les programmes sont compilés uniquement par GitHub Actions, à partir du code public de ce dépôt.
+Les programmes ne sont **pas encore signés numériquement**. C'est pour ça que Windows affiche un avertissement au premier lancement.
+Ils sont fabriqués uniquement par GitHub Actions, à partir du code public de ce dépôt, et chaque version est approuvée par [Vanottib](https://github.com/Vanottib).
 
 ### Vie privée (Privacy policy)
 
